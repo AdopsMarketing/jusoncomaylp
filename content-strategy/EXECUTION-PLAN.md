@@ -59,15 +59,10 @@ Read this file before doing anything. The next task is always the next ❌ in th
 
 | # | Page | Brief | Draft | QA |
 |---|---|---|---|---|
-| 1 | `/lp/cancer-treatment-cost` | `briefs/lp-cancer-treatment-cost.md` | ❌ | ❌ |
-| 2 | `/lp/oncologist-near-me` | `briefs/lp-oncologist-near-me.md` | ❌ | ❌ |
-| 3 | `/lp/cancer-treatment-chennai` | `briefs/lp-cancer-treatment-chennai.md` | ❌ | ❌ |
-| 4 | `/lp/jus-onco-chennai` | `briefs/lp-jus-onco-chennai.md` | ❌ | ❌ |
+| 1 | `/lp/main` (single long-scroll LP, replaces ppc-1) | `briefs/lp-main.md` | ❌ | ❌ |
 
-Drafts → `content-strategy/drafts/[slug].md`
-QA reports → `content-strategy/drafts/[slug]-humanization-report.md`
-
-Priority: LP 1 first (cost-intent is the highest-volume SKAG cluster and aligns with the core positioning). Then LP 2. LPs 3–4 after.
+Draft → `content-strategy/drafts/lp-main.md`
+QA report → `content-strategy/drafts/lp-main-humanization-report.md`
 
 ---
 
